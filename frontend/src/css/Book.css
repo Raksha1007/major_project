@@ -1,0 +1,148 @@
+.book_container {
+      display: flex;
+      flex-wrap: wrap;
+      width: 100%;
+      height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .book_content {
+      width: 100%;
+      max-width: 450px;
+      padding: 24px;
+      overflow-y: auto;
+      height: 100vh;
+      box-sizing: border-box;
+      border-right: 1px solid #e0e0e0;
+    }
+    .map_outer_container {
+      flex-grow: 1;
+      height: 100vh;
+    }
+    .map_container {
+      width: 100%;
+      height: 100%;
+    }
+    @media (max-width: 768px) {
+      .book_content {
+        max-width: 100%;
+        height: 50vh;
+        border-right: 0;
+        border-bottom: 1px solid #e0e0e0;
+      }
+      .map_outer_container {
+        height: 50vh;
+      }
+    }
+
+    .search_section {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .search_section span {
+      font-size: 20px;
+    }
+    .search_section input {
+      flex-grow: 1;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    .search_section button {
+      padding: 10px 16px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .search_section button:hover {
+      background-color: #0056b3;
+    }
+
+    .stations_list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .station_card {
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .station_card h3 {
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+    .station_card p {
+      margin: 4px 0;
+      color: #555;
+    }
+    .station_status {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .station_status .available {
+      color: #2f855a;
+      background-color: #c6f6d5;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    .station_status .occupied {
+      color: #c53030;
+      background-color: #fed7d7;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    .station_status .busy_rate {
+      font-size: 14px;
+      color: #718096;
+    }
+    
+    .station_actions {
+      display: flex;
+      gap: 8px;
+    }
+    .station_actions button {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #007bff;
+      background-color: #007bff;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .station_actions button:disabled {
+      background-color: #e0e0e0;
+      border-color: #e0e0e0;
+      cursor: not-allowed;
+    }
+    .station_actions button + button {
+      background-color: white;
+      color: #c53030;
+      border-color: #c53030;
+    }
+    .timer_display {
+      margin-top: 12px;
+      color: #007bff;
+      font-weight: bold;
+    }
+    .know_more {
+      margin-top: 20px;
+    }
+    .know {
+      color: #007bff;
+      text-decoration: none;
+    }
+    .know:hover {
+      text-decoration: underline;
+    }
